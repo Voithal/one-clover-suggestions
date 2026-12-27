@@ -5,7 +5,8 @@ Suggestion inbox for the one-clover app.
 
 Alle Versionen bleiben auf GitHub verfuegbar. Jede Version ist ein eigenes Release.
 
-- [one-clover 0.1.4 (neueste)](https://github.com/Voithal/one-clover-suggestions/releases/download/v0.1.4/one-clover-x86_64.AppImage)
+- [one-clover 0.1.5 (neueste)](https://github.com/Voithal/one-clover-suggestions/releases/download/v0.1.5/one-clover-x86_64.AppImage)
+- [one-clover 0.1.4](https://github.com/Voithal/one-clover-suggestions/releases/download/v0.1.4/one-clover-x86_64.AppImage)
 - [one-clover 0.1.3](https://github.com/Voithal/one-clover-suggestions/releases/download/v0.1.3/one-clover-x86_64.AppImage)
 - [one-clover 0.1.2](https://github.com/Voithal/one-clover-suggestions/releases/download/v0.1.2/one-clover-x86_64.AppImage)
 - [one-clover 0.1.1](https://github.com/Voithal/one-clover-suggestions/releases/download/v0.1.1/one-clover-x86_64.AppImage)
