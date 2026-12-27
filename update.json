@@ -1,6 +1,6 @@
 {
-  "version": "0.1.3",
-  "url": "https://github.com/Voithal/one-clover-suggestions/releases/download/v0.1.3/one-clover-x86_64.AppImage",
-  "sha256": "9eb05e1df50b62a1833ed19064b9cae63c0d397becf48075b55944efde5d3fec",
-  "notes": "Neue Version 0.1.3"
+  "version": "0.1.4",
+  "url": "https://github.com/Voithal/one-clover-suggestions/releases/download/v0.1.4/one-clover-x86_64.AppImage",
+  "sha256": "9b18918b9ba5de0e8330b52022ed9d8f6e470320e48c0a8ab8cbe59685f2e6d0",
+  "notes": "Update-Installation auch aus entpacktem Ordner"
 }
