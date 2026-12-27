@@ -1,5 +1,6 @@
 {
-  "version": "0.1.0",
-  "url": "https://github.com/Voithal/one-clover-suggestions/releases/download/v0.1.0/one-clover-x86_64.AppImage",
-  "sha256": "4b49df9b67f60fb971aa7c7ea00c635885fdc9c718607742c965e2341d7f7664"
+  "version": "0.1.1",
+  "url": "https://github.com/Voithal/one-clover-suggestions/releases/download/v0.1.1/one-clover-x86_64.AppImage",
+  "sha256": "8ca31f60944d130b1b515a7689ada8a2560b8b24e6b5ac56b06b227347e1b322",
+  "notes": "Clips löschen, Suggestions direkt in der App senden, helles Design, Clip erstellen, Nobara-Fix"
 }
