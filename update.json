@@ -1,6 +1,6 @@
 {
-  "version": "0.1.7",
-  "url": "https://github.com/Voithal/one-clover-suggestions/releases/download/v0.1.7/one-clover-x86_64.AppImage",
-  "sha256": "3588ba2ea24a6d22ba1312a95a28ac2ae6428e876b14700feba9213f398de243",
-  "notes": "Nobara-Fix, mehrere Update-Notizen sichtbar, Datum in den Notizen, Audio-Lautstärke und höhere Auflösung"
+  "version": "0.1.8",
+  "url": "https://github.com/Voithal/one-clover-suggestions/releases/download/v0.1.8/one-clover-x86_64.AppImage",
+  "sha256": "0267c39412c9898fe877588aef880df29027705cb5731f2daaf93de49ddad592",
+  "notes": "Clips in der App öffnen, Datum der Update-Notizen korrigiert"
 }
