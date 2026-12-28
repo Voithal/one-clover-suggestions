@@ -1,6 +1,6 @@
 {
-  "version": "0.1.6",
-  "url": "https://github.com/Voithal/one-clover-suggestions/releases/download/v0.1.6/one-clover-x86_64.AppImage",
-  "sha256": "956ab112b00d6e0e4836def67d4a5d88152c2e0f9f1921807a8135357a2a039e",
-  "notes": "Neue Optionen und Fixes: Clips, Suggestions, Update-Verwaltung und Dark Mode verbessert"
+  "version": "0.1.7",
+  "url": "https://github.com/Voithal/one-clover-suggestions/releases/download/v0.1.7/one-clover-x86_64.AppImage",
+  "sha256": "3bae8b17b6ac26701746642057f5ab4c4559a981b6283ccfdbc4c5c1dcfca19e",
+  "notes": "Nobara-Fix, mehrere Update-Notizen sichtbar, Datum in den Notizen, Audio-Lautstärke und höhere Auflösung"
 }
