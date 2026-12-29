@@ -1,6 +1,6 @@
 {
-  "version": "0.1.8",
-  "url": "https://github.com/Voithal/one-clover-suggestions/releases/download/v0.1.8/one-clover-x86_64.AppImage",
-  "sha256": "0267c39412c9898fe877588aef880df29027705cb5731f2daaf93de49ddad592",
-  "notes": "Clips in der App öffnen, Datum der Update-Notizen korrigiert"
+  "version": "0.1.9",
+  "url": "https://github.com/Voithal/one-clover-suggestions/releases/download/v0.1.9/one-clover-x86_64.AppImage",
+  "sha256": "3cce6270b5199a5fb534e24580c8a91195cbc9a0acc5bae598e9e04963a8c2ef",
+  "notes": "In Rust neu geschrieben, weniger Systemlast"
 }
